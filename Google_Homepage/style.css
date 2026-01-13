@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #202124;
+    color: #e8eaed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Top Navigation */
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    font-size: 14px;
+}
+
+.top-nav a {
+    color: #e8eaed;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.apps {
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.profile {
+    width: 32px;
+    height: 32px;
+    background: #5f6368;
+    border-radius: 50%;
+}
+
+/* Main Section */
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo {
+    font-size: 90px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+    align-items: center;
+    background: #303134;
+    border-radius: 32px;
+    padding: 10px 15px;
+    width: 600px;
+    max-width: 90%;
+    height: 45px;
+}
+
+.search-box input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #e8eaed;
+    font-size: 16px;
+    padding: 0 10px;
+}
+
+.icon {
+    padding: 2;
+    cursor: pointer;
+}
+
+.icon:hover {
+    background: rgba(255,255,255,0.05);
+    border-radius: 50%;
+}
+
+#mic {
+    margin-right: 20px;
+}
+
+/* Buttons */
+.buttons {
+    margin-top: 25px;
+}
+
+.buttons button {
+    background: #303134;
+    border: 1px solid #303134;
+    color: #e8eaed;
+    padding: 10px 16px;
+    margin: 0 5px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.buttons button:hover {
+    border: 1px solid #5f6368;
+}
+
+/* Languages */
+.languages {
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+.languages a {
+    color: #8ab4f8;
+    margin: 0 5px;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    background: #171717;
+    font-size: 14px;
+}
+
+.footer-top {
+    padding: 15px 20px;
+    border-bottom: 1px solid #3c4043;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+}
+
+.footer-bottom a {
+    color: #9aa0a6;
+    text-decoration: none;
+    margin-right: 15px;
+}
+.footer-left a {
+    margin-right: 20px;
+}
